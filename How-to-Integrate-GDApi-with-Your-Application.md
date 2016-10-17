@@ -27,11 +27,11 @@ There are three parameters required to invoke init function: Game id, user id an
 
 There are two types ads which the developer can request for: Interstitial and banner ads.
 
-Interstitial ads are full screen ads that cover the interface of their host application. They're typically displayed at natural transition points in the flow of an application, such as between activities or during the pause between levels in a game. 
+**Interstitial ads** are full screen ads that cover the interface of their host application. They're typically displayed at natural transition points in the flow of an application, such as between activities or during the pause between levels in a game. 
 
-Banner ads are rectangular graphic display that stretches across bottom of a website.
+**Banner ads** are rectangular graphic display that stretches across bottom of a website.
 
-The picture below demonstrates how to request for banner and interstitial ads using GDApi. It uses _ShowBanner()_ function to request and the function gets parameter as a json string.
+The picture below demonstrates how to request for banner and interstitial ads using GDApi. It uses **_ShowBanner()_** function to request and the function gets parameter as a json string.
 
 <img src="http://www.gamedistribution.com/images/gd-android/gdand5.png" width="700">
 
