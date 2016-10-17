@@ -8,7 +8,7 @@ There are two required files to use our GDApi:
 
 Firstly, as you can see at the picture below, after downloading _gdapi.jar_ file from our page, it is supposed to be placed into "libs" folder under your project. Copy _gdapi.jar_ file and paste it into "libs" folder.
 
-<img src="http://www.gamedistribution.com/images/gd-android/gdand1.png">
+![](http://www.gamedistribution.com/images/gd-android/gdand1.png)
 
 Secondly and finally, the library is supposed to be included and compiled at "build.gradle". There are two different ways to do it. The pictures below illustrate how to do it. 
 
